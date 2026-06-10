@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <title>爱心接龙 H5 - 首页</title>
+    <link rel="stylesheet" href="./styles.css?v=20260610-lottery-v2" />
+  </head>
+  <body data-page="home">
+    <main class="app-shell">
+      <section class="phone-frame page-home" aria-label="爱心接龙首页">
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span class="signals">▮▮▮  ▱</span>
+        </div>
+
+        <header class="home-hero">
+          <img class="hero-art" src="./assets/dragon-hero.png" alt="爱心接龙首页主视觉" />
+          <div class="home-title">
+            <p class="overline">公益互动接龙季</p>
+            <h1>爱心接龙</h1>
+            <p>找到一个项目，加入一条龙，把善意接下去</p>
+          </div>
+        </header>
+
+        <section class="stats-strip" aria-label="精选数据">
+          <article>
+            <b>8,888,888</b>
+            <span>累计米数</span>
+          </article>
+          <article>
+            <b>126,520</b>
+            <span>参与人次</span>
+          </article>
+          <article>
+            <b>3,612</b>
+            <span>龙小队</span>
+          </article>
+        </section>
+
+        <div class="home-actions">
+          <a class="home-create-button" href="./create.html?from=home&t=20260610-lottery-v2">发起我的接龙</a>
+        </div>
+
+        <section class="rank-card home-section" aria-labelledby="home-rank-title">
+          <div class="section-head">
+            <h2 id="home-rank-title">全服接龙榜单</h2>
+            <span class="soft-pill">点击入队</span>
+          </div>
+          <div class="podium home-podium">
+            <a class="rank-item second" href="./relay.html?team=hope&from=home&t=20260610-lottery-v2">
+              <span class="rank-dragon" aria-hidden="true">
+                <span class="dragon-tail"></span>
+                <span class="dragon-head"></span>
+              </span>
+              <span class="rank-no">2</span>
+              <b>希望之光</b>
+              <p>6,666,666 米</p>
+            </a>
+            <a class="rank-item first" href="./relay.html?team=dragon&from=home&t=20260610-lottery-v2">
+              <span class="rank-dragon" aria-hidden="true">
+                <span class="dragon-tail"></span>
+                <span class="dragon-head"></span>
+              </span>
+              <span class="rank-no">1</span>
+              <b>爱心长龙队</b>
+              <p>8,888,888 米</p>
+            </a>
+            <a class="rank-item third" href="./relay.html?team=warm&from=home&t=20260610-lottery-v2">
+              <span class="rank-dragon" aria-hidden="true">
+                <span class="dragon-tail"></span>
+                <span class="dragon-head"></span>
+              </span>
+              <span class="rank-no">3</span>
+              <b>温暖传递者</b>
+              <p>5,555,555 米</p>
+            </a>
+          </div>
+          <p class="rank-note">
+            <span>活动截止至 6月13日24点</span>
+            <span>距离截止还有 <b data-countdown>--天--小时--分--秒</b></span>
+            <span>榜单前 3 名小队项目瓜分 <b>百万公益金</b></span>
+          </p>
+        </section>
+
+        <section class="home-section" aria-labelledby="project-title">
+          <div class="section-head">
+            <h2 id="project-title">公益项目</h2>
+            <span class="live-dot">正在接龙</span>
+          </div>
+          <div class="project-grid">
+            <a class="project-card" href="./project.html?project=flower&from=home&t=20260610-lottery-v2">
+              <div class="project-cover scene-warm" style="--cover-image: url('./assets/project-flower.png')">
+                <span>小红花</span>
+              </div>
+              <div>
+                <strong>小红花成长基金</strong>
+                <p>陪伴困境儿童完成一学期的学习与生活补给。</p>
+                <small>832 条龙小队 · 2,526 人参与</small>
+              </div>
+            </a>
+            <a class="project-card" href="./project.html?project=mountain&from=home&t=20260610-lottery-v2">
+              <div class="project-cover scene-green" style="--cover-image: url('./assets/project-mountain.png')">
+                <span>山野</span>
+              </div>
+              <div>
+                <strong>山里娃温暖包</strong>
+                <p>为山区孩子送去冬衣、书包和一份被看见的安心。</p>
+                <small>519 条龙小队 · 1,920 人参与</small>
+              </div>
+            </a>
+            <a class="project-card" href="./project.html?project=music&from=home&t=20260610-lottery-v2">
+              <div class="project-cover scene-blue" style="--cover-image: url('./assets/project-music.png')">
+                <span>童声</span>
+              </div>
+              <div>
+                <strong>乡村音乐教室</strong>
+                <p>用乐器和课程点亮孩子们的表达力。</p>
+                <small>366 条龙小队 · 1,284 人参与</small>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section class="feature-card home-section" aria-labelledby="home-featured-title">
+          <div class="section-head">
+            <h2 id="home-featured-title">精选接龙</h2>
+            <a class="text-link" href="./relay.html?from=home&t=20260610-lottery-v2">更多 ›</a>
+          </div>
+          <div class="ugc-strip" id="featuredStrip"></div>
+        </section>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="modal-layer" id="modalLayer" hidden></div>
+    <div class="success-layer" id="successLayer" hidden></div>
+    <script src="./app.js?v=20260610-lottery-v2"></script>
+  </body>
+</html>

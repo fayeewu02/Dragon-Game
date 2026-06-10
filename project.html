@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <title>爱心接龙 H5 - 项目龙小队</title>
+    <link rel="stylesheet" href="./styles.css?v=20260610-lottery-v2" />
+  </head>
+  <body data-page="project">
+    <main class="app-shell">
+      <section class="phone-frame page-project" aria-label="项目龙小队页面">
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span class="signals">▮▮▮  ▱</span>
+        </div>
+
+        <nav class="top-nav">
+          <a href="./index.html" aria-label="返回上一页" data-back-button>‹</a>
+          <span>项目龙小队</span>
+        </nav>
+
+        <header class="project-banner">
+          <img src="./assets/project-flower.png" alt="公益项目视觉" />
+          <div>
+            <p class="overline">公益项目</p>
+            <h1>项目龙小队</h1>
+            <p>选择一个公益项目，查看正在发起的爱心接龙小队。</p>
+          </div>
+        </header>
+
+        <section class="project-overview" aria-label="项目数据概览">
+          <article>
+            <b>832</b>
+            <span>发起接龙</span>
+          </article>
+          <article>
+            <b>2,526</b>
+            <span>参与人次</span>
+          </article>
+          <article>
+            <b>1,208,660</b>
+            <span>累计米数</span>
+          </article>
+        </section>
+
+        <section class="team-section" aria-labelledby="team-title">
+          <div class="section-head">
+            <h2 id="team-title">本项目龙小队</h2>
+            <div class="sort-tabs" aria-label="排序">
+              <button class="active" type="button" data-team-sort="time">最新</button>
+              <button type="button" data-team-sort="hot">热度</button>
+            </div>
+          </div>
+
+          <label class="search-box">
+            <span>⌕</span>
+            <input type="search" placeholder="搜索小队名、发起人或口号" data-team-search />
+          </label>
+
+          <div class="team-list" id="teamList"></div>
+        </section>
+
+        <a class="floating-create" href="./create.html?from=project">发起我的接龙</a>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js?v=20260610-lottery-v2"></script>
+  </body>
+</html>

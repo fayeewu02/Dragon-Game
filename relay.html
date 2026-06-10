@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <title>爱心接龙 H5 - 接龙页面</title>
+    <link rel="stylesheet" href="./styles.css?v=20260610-lottery-v2" />
+  </head>
+  <body data-page="relay">
+    <main class="app-shell">
+      <section class="phone-frame" aria-label="爱心接龙 H5">
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span class="signals">▮▮▮  ▱</span>
+        </div>
+
+        <nav class="top-nav relay-nav">
+          <a href="./index.html" aria-label="返回上一页" data-back-button>‹</a>
+          <span>接龙详情</span>
+        </nav>
+
+        <header class="hero">
+          <img class="hero-art" src="./assets/dragon-hero.png" alt="卡通神龙公益接龙主视觉" />
+          <button class="rule-button" type="button" data-open-rules>活动<br />规则</button>
+          <div class="title-lockup">
+            <p class="overline">小红花公益发起</p>
+            <h1>爱心接龙</h1>
+            <p>汇聚每份爱　连接每颗心</p>
+          </div>
+          <div class="sponsor-card">
+            <div class="flower-logo" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><i></i>
+            </div>
+            <div>
+              <strong>发起方：小红花公益</strong>
+              <p>我们相信，每一份小小的善意，都能汇聚成改变世界的力量。</p>
+            </div>
+          </div>
+        </header>
+
+        <section class="play-card" aria-labelledby="play-title">
+          <div class="section-head">
+            <h2 id="play-title">接龙玩法</h2>
+            <span class="soft-pill">今日可参与</span>
+          </div>
+          <div class="play-grid">
+            <button class="play-button money" type="button" data-play="money">
+              <span class="play-icon">♥</span>
+              <b>捐善款</b>
+            </button>
+            <button class="play-button draw" type="button" data-play="draw">
+              <span class="play-icon">◌</span>
+              <b>捐绘画</b>
+            </button>
+            <button class="play-button voice" type="button" data-play="voice">
+              <span class="play-icon">♪</span>
+              <b>捐歌声</b>
+            </button>
+            <button class="play-button smile" type="button" data-play="smile">
+              <span class="play-icon">☻</span>
+              <b>捐微笑</b>
+            </button>
+          </div>
+          <button class="invite-button play-invite-button" type="button" data-invite>
+            邀请好友一起接龙
+          </button>
+          <div class="progress-wrap">
+            <div class="progress-track">
+              <div class="progress-fill" data-progress-fill></div>
+              <span class="milestone-marker" aria-hidden="true"></span>
+              <button class="treasure-chest" type="button" data-open-chest aria-label="奖池宝箱" aria-disabled="true">
+                <span class="chest-lid" aria-hidden="true"></span>
+                <span class="chest-body" aria-hidden="true"></span>
+                <span class="chest-lock" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="progress-meta">
+              <span>已完成 <b data-progress-percent>68%</b></span>
+              <span data-progress-target-copy>距离下一奖池还差 <b data-progress-distance>320 米</b></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="feature-card" aria-labelledby="featured-title">
+          <div class="section-head">
+            <h2 id="featured-title">精选接龙</h2>
+            <button class="text-link" type="button">更多 ›</button>
+          </div>
+          <div class="ugc-strip" id="featuredStrip"></div>
+        </section>
+
+        <section class="feed-card" aria-labelledby="feed-title">
+          <div class="section-head">
+            <h2 id="feed-title">接龙展示</h2>
+            <span class="live-dot">实时更新</span>
+          </div>
+          <nav class="tabs" aria-label="接龙类型筛选">
+            <button class="active" type="button" data-filter="all">全部</button>
+            <button type="button" data-filter="money">捐善款</button>
+            <button type="button" data-filter="draw">捐绘画</button>
+            <button type="button" data-filter="voice">捐歌声</button>
+            <button type="button" data-filter="smile">捐微笑</button>
+          </nav>
+          <div class="feed-list" id="feedList"></div>
+        </section>
+
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="modal-layer" id="modalLayer" hidden></div>
+    <div class="success-layer" id="successLayer" hidden></div>
+
+    <script src="./app.js?v=20260610-lottery-v2"></script>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <title>爱心接龙 H5 - 发起接龙</title>
+    <link rel="stylesheet" href="./styles.css?v=20260610-lottery-v2" />
+  </head>
+  <body data-page="create">
+    <main class="app-shell">
+      <section class="phone-frame page-create" aria-label="发起接龙页面">
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span class="signals">▮▮▮  ▱</span>
+        </div>
+
+        <nav class="top-nav">
+          <a href="./project.html" aria-label="返回上一页" data-back-button>‹</a>
+          <span>发起接龙</span>
+        </nav>
+
+        <header class="create-preview" data-theme-preview>
+          <img src="./assets/project-flower.png" alt="接龙封面预览" />
+          <div>
+            <p class="overline">公益项目</p>
+            <h1>我的爱心龙小队</h1>
+            <p>每个人做一点点，世界就会改变很多</p>
+          </div>
+        </header>
+
+        <form class="create-form" id="createForm">
+          <section class="form-card" aria-labelledby="visual-title">
+            <div class="section-head">
+              <h2 id="visual-title">视觉自定义</h2>
+              <span class="soft-pill">封面可换</span>
+            </div>
+            <div class="theme-row" aria-label="主题选择">
+              <button class="theme-swatch active" style="background:#ffb84d" type="button" data-theme="#ffb84d" aria-label="暖橙主题"></button>
+              <button class="theme-swatch" style="background:#6fcf74" type="button" data-theme="#6fcf74" aria-label="草地主题"></button>
+              <button class="theme-swatch" style="background:#7ec9f2" type="button" data-theme="#7ec9f2" aria-label="晴空主题"></button>
+              <button class="theme-swatch" style="background:#f2776d" type="button" data-theme="#f2776d" aria-label="小红花主题"></button>
+            </div>
+            <label class="upload-line">
+              <span>更换封面</span>
+              <input type="file" accept="image/*" data-cover-upload />
+              <b>选择图片</b>
+            </label>
+          </section>
+
+          <section class="form-card" aria-labelledby="info-title">
+            <h2 id="info-title">接龙信息</h2>
+            <label class="stack-field project-binding-field">
+              <span>绑定公益项目</span>
+              <div class="project-picker">
+                <div class="project-combobox" data-project-combobox>
+                  <input autocomplete="off" placeholder="搜索或选择公益项目" data-project-search aria-expanded="false" aria-controls="projectDropdown" />
+                  <button class="project-picker-toggle" type="button" data-project-toggle aria-label="查看全部公益项目"></button>
+                  <div class="project-options" id="projectDropdown" data-project-options hidden></div>
+                </div>
+                <input type="hidden" name="project" value="flower" data-project-value />
+              </div>
+            </label>
+            <label class="stack-field">
+              <span>接龙名称</span>
+              <input maxlength="16" value="我的爱心龙小队" name="relayName" data-preview-name />
+            </label>
+            <label class="stack-field">
+              <span>发起人名称</span>
+              <input maxlength="16" value="阳光小宇" name="starter" />
+            </label>
+            <label class="stack-field">
+              <span>一起接龙口号</span>
+              <input maxlength="30" value="每个人做一点点，世界就会改变很多" name="slogan" />
+            </label>
+            <div class="target-row">
+              <label class="stack-field">
+                <span>接龙目标</span>
+                <input type="number" min="1" value="1000" name="target" />
+              </label>
+              <label class="stack-field">
+                <span>单位</span>
+                <select name="unit">
+                  <option>米</option>
+                  <option>元</option>
+                </select>
+              </label>
+            </div>
+          </section>
+
+          <section class="form-card" aria-labelledby="config-title">
+            <div class="section-head">
+              <h2 id="config-title">玩法配置</h2>
+              <span class="soft-pill">可多选</span>
+            </div>
+            <div class="config-grid">
+              <label class="config-option money">
+                <input type="checkbox" name="plays" value="money" checked />
+                <span class="play-icon">♥</span>
+                <b>捐善款</b>
+              </label>
+              <label class="config-option draw">
+                <input type="checkbox" name="plays" value="draw" checked />
+                <span class="play-icon">◌</span>
+                <b>捐绘画</b>
+              </label>
+              <label class="config-option voice">
+                <input type="checkbox" name="plays" value="voice" checked />
+                <span class="play-icon">♪</span>
+                <b>捐歌声</b>
+              </label>
+              <label class="config-option smile">
+                <input type="checkbox" name="plays" value="smile" checked />
+                <span class="play-icon">☻</span>
+                <b>捐微笑</b>
+              </label>
+            </div>
+          </section>
+
+          <button class="submit-create" type="submit">确认发起</button>
+        </form>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js?v=20260610-lottery-v2"></script>
+  </body>
+</html>
